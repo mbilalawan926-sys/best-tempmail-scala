@@ -1,0 +1,7 @@
+# JitPack builds with JDK 8 unless told otherwise, and this library needs 11.
+jdk:
+  - openjdk17
+before_install:
+  - sdk install sbt
+install:
+  - sbt +publishM2
