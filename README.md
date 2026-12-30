@@ -10,7 +10,7 @@ With [JitPack](https://jitpack.io/#mbilalawan926-sys/best-tempmail-scala), in `b
 
 ```scala
 resolvers += "jitpack" at "https://jitpack.io"
-libraryDependencies += "com.github.mbilalawan926-sys" %% "best-tempmail-scala" % "v1.0.0" % Test
+libraryDependencies += "com.github.mbilalawan926-sys.best-tempmail-scala" %% "best-tempmail-scala" % "v1.0.0" % Test
 ```
 
 ## Use
